@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primera Página </title>
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <!-- Favicon-->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <!-- Font Awesome icons (free version)-->
+    <script src="https://use.fontawesome.com/releases/v6.1.0/js/all.js" crossorigin="anonymous"></script>
+    <!-- Google fonts-->
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+    <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css" />
+
+
+</head>
+<body>
+    <header class="encabezado">
+        <nav class="barra-menu">
+            <div class="contenedor-menu">
+
+                 <a href="#" class="logo">Mi Sitio</a>
+
+                <button class="boton-menu" id="menuBtn">
+                   ☰
+                </button>
+
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#favoritos">Favoritos</a></li>
+                    <li><a href="#sobreMi">Sobre mi</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+<main>
+<div>
+ <section class="info" id="inicio">
+     <img class="avatar" src="../pagina/assets/portafolio/avatar/avataaars.png">
+       <h1 class="name" > Gabriel Díaz </h1>
+           <div class="divider-custom divider-light">
+           <div class="divider-custom-line"></div>
+           <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
+           <div class="divider-custom-line"></div>
+</section>
+</div>
+
+          <section class="tarjetas" id="favoritos">
+        <h1 class="titulo">Pasatiempos</h1>
+
+        <div class="divider-custom divider-light">
+            <div class="divider-custom-line"></div>
+            <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
+            <div class="divider-custom-line"></div>
+        </div>
+
+            <section class="contenedor-tarjetas" > 
+                
+                <div class="tarjeta">
+                    <img class="tarjetaimagen" src="../pagina/assets/portafolio/Playful cat-bro.png" alt="">
+                    <h1 class="titulo tarjeta">ANIMALES</h1>
+                    <p class="tarjeta descricion">tengo tres gatos persas</p>
+
+                </div>
+
+                <div class="tarjeta">
+                    <img class="tarjetaimagen" src="../pagina/assets/portafolio/Camping-amico.png" alt="">
+                    <h3 class="titulo tarjeta">MIS PASATIEMPOS</h3>
+                    <p class="tarjeta descricion"> me gusta mucho leer, ir a acampar y me gusta leer</p>
+                </div>
+
+                <div class="tarjeta">
+                    <img class="tarjetaimagen" src="../pagina/assets/portafolio/brunch food-pana.png" alt="">
+                    <h3 class="titulo tarjeta">COMIDA</h3>
+                    <p class="tarjeta descricion">me gusta mucho los pasteles, galletas y carne </p>
+                </div>
+
+                <div class="tarjeta">
+                    <img class="tarjetaimagen" src="../pagina/assets/portafolio/Cohort analysis.gif" alt="">
+                    <h3 class="titulo tarjeta">COLORES</h3>
+                    <p class="tarjeta descricion"> me gusta mucho el azules y el blanco</p>
+                </div>
+
+                <div class="tarjeta">
+                    <img class="tarjetaimagen" src="../pagina/assets/portafolio/Card game-pana.png">
+                    <h3 class="titulo tarjeta">DEPORTES</h3>
+                    <p class="tarjeta descricion"> me gustan mucho los deporte </p>
+                </div>
+
+                <div class="tarjeta">
+                    <img class="tarjetaimagen" src="../pagina/assets/portafolio/Videotape-bro.png">
+                    <h3 class="titulo tarjeta">PELICULAS</h3>
+                    <p class="tarjeta descricion">mis películas favoritas son la noche de las narices frias, x men y algunas de marvel</p>
+                </div>
+        </section>
+
+         <section class="sobre-mi" id="sobreMi">
+        <h1 class="titulo">Sobre mi</h1>
+
+        <div class="divider-custom divider-light">
+            <div class="divider-custom-line"></div>
+            <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
+            <div class="divider-custom-line"></div>
+        </div>
+
+        <div class="dos-columnas">
+            <p class="columna">soy alguien que no se conforma con lo superficial y que disfruta desglosando cómo funciona el mundo, ya sea desde una célula o desde una estructura social. </p>
+            <p class="columna">en la actualidad me voy a graduar de quinto bachillerato  </p>
+        </div>
+
+    </section>
+
+    <section class="contacto" id="contacto">
+        <h1 class="titulo">Contacto</h1>
+
+        <div class="divider-custom divider-light">
+            <div class="divider-custom-line"></div>
+            <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
+            <div class="divider-custom-line"></div>
+        </div>
+
+        <div class="contenedor-formulario">
+
+              <form id="formulario" action="/enviar-datos" method="post">
+
+                <label class="etiqueta" for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required>
+           
+                <label class="etiqueta" for="correo">Correo</label>
+                <input type="email" id="correo" name="correo" required>
+            
+                <label class="etiqueta" for="tel">Número de Teléfono</label>
+                <input type="tel" id="tel" name="tel" required>
+
+                <label class="etiqueta" for="mensaje">Mensaje</label>
+                <textarea name="mensaje" id="mensaje" cols="30" rows="10"></textarea>
+                 
+                
+                <button type="submit">Enviar</button>
+                <a href="mailto:ceduelvalleant@gmail.com" id="envioCorreo"></a>
+            </form>
+
+        </div>
+        
+    </section>
+
+    <footer class="contenedor-footer">
+
+
+        
+    </footer>
+    </main>
+
+
+    <footer class="contenedor-footer">
+        <div class="tres-columnas">
+            <div class="columna-ubicacion">
+                <h1>Ubicación</h4>
+                <p>Sacatepéquez, Guatemala</p>
+                <div class="mapa">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.919254054297!2d-90.74494972615938!3d14.546609978398758!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85890e1735097955%3A0x95d3d150cd23eeb8!2sCentro%20Educativo%20El%20Valle!5e0!3m2!1ses-419!2sgt!4v1779372577346!5m2!1ses-419!2sgt" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>ef
+            </div>
+
+            <div class="columna-otros">
+
+                <div class="filas-footer">
+                    <h3>Centro Educativo El Valle</h3>
+                    <h3 >Redes Sociales</h3>
+                    <div class="contenedor-sociales">
+                        <a href="https://facebook.com" target="_blank" class="icono-social facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a href="https://linkedin.com" target="_blank" class="icono-social linkedin" >
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </footer>
+    
+        <div id="modoTarjeta" class="modo">
+        <div class="contenido-tarjeta">
+            <button class="cerrar-modo" id="cerrarModo">&times;</button>
+            <img id="modoImg" src="" alt="Pasatiempo">
+            <h2 id="modoTitulo"></h2>
+            <div class="divider-custom divider-light">
+                <div class="divider-custom-line"></div>
+                <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
+                <div class="divider-custom-line"></div>
+            </div>
+            <p id="modoDescripcion"></p>
+        </div>
+    </div>
+
+    <script src="js/scripts.js"></script>
+
+</body>
+</html>
