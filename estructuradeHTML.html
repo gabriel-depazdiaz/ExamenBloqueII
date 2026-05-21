@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
-
+    
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Primera Página </title>
-    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Presentación</title>
 
     <!-- Favicon-->
     <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
@@ -17,18 +17,18 @@
 
 
 </head>
-<body>
+<body> 
     <header class="encabezado">
         <nav class="barra-menu">
             <div class="contenedor-menu">
-
-                 <a href="#" class="logo">Mi Sitio</a>
+                
+                <a href="#" class="logo">Mi Sitio</a>
 
                 <button class="boton-menu" id="menuBtn">
                    ☰
                 </button>
 
-                <ul class="nav-links">
+                <ul class="nav-links" id="navLinks">
                     <li><a href="#inicio">Inicio</a></li>
                     <li><a href="#favoritos">Favoritos</a></li>
                     <li><a href="#sobreMi">Sobre mi</a></li>
@@ -37,20 +37,23 @@
             </div>
         </nav>
     </header>
+    
 
-<main>
-<div>
- <section class="info" id="inicio">
-     <img class="avatar" src="../pagina/assets/portafolio/avatar/avataaars.png">
-       <h1 class="name" > Gabriel Díaz </h1>
-           <div class="divider-custom divider-light">
-           <div class="divider-custom-line"></div>
-           <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-           <div class="divider-custom-line"></div>
-</section>
-</div>
 
-          <section class="tarjetas" id="favoritos">
+    <section class="info" id="inicio">
+        <img src="assets/img/Avatar.png" alt="avatar">
+        <h1 class="titulo">Camila Pío</h1>
+        
+            <div class="divider-custom divider-light">
+                <div class="divider-custom-line"></div>
+                <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
+                <div class="divider-custom-line"></div>
+            </div>
+        <p class="">21000796</p>
+        <p class="">Técnico en Desarrollo de Software</p>
+    </section>
+
+    <section class="tarjetas" id="favoritos">
         <h1 class="titulo">Pasatiempos</h1>
 
         <div class="divider-custom divider-light">
@@ -59,47 +62,36 @@
             <div class="divider-custom-line"></div>
         </div>
 
-            <section class="contenedor-tarjetas" > 
-                
-                <div class="tarjeta">
-                    <img class="tarjetaimagen" src="../pagina/assets/portafolio/Playful cat-bro.png" alt="">
-                    <h1 class="titulo tarjeta">ANIMALES</h1>
-                    <p class="tarjeta descricion">tengo tres gatos persas</p>
+        <div class="contenedor-tarjetas">
 
-                </div>
+            <div class="tarjeta">
+                <img class="img-fluid" src="assets/img/portfolio/Atletismo.png" alt="Atletismo" />
+            </div>
 
-                <div class="tarjeta">
-                    <img class="tarjetaimagen" src="../pagina/assets/portafolio/Camping-amico.png" alt="">
-                    <h3 class="titulo tarjeta">MIS PASATIEMPOS</h3>
-                    <p class="tarjeta descricion"> me gusta mucho leer, ir a acampar y me gusta leer</p>
-                </div>
+            <div class="tarjeta">
+                <img class="img-fluid" src="assets/img/portfolio/Comic.png" alt="Comic" />
+            </div>
 
-                <div class="tarjeta">
-                    <img class="tarjetaimagen" src="../pagina/assets/portafolio/brunch food-pana.png" alt="">
-                    <h3 class="titulo tarjeta">COMIDA</h3>
-                    <p class="tarjeta descricion">me gusta mucho los pasteles, galletas y carne </p>
-                </div>
+            <div class="tarjeta">
+                <img class="img-fluid" src="assets/img/portfolio/Libros.png" alt="Libros" />
+            </div>
 
-                <div class="tarjeta">
-                    <img class="tarjetaimagen" src="../pagina/assets/portafolio/Cohort analysis.gif" alt="">
-                    <h3 class="titulo tarjeta">COLORES</h3>
-                    <p class="tarjeta descricion"> me gusta mucho el azules y el blanco</p>
-                </div>
+            <div class="tarjeta">
+                <img class="img-fluid" src="assets/img/portfolio/Luna.png" alt="Luna" />
+            </div>
 
-                <div class="tarjeta">
-                    <img class="tarjetaimagen" src="../pagina/assets/portafolio/Card game-pana.png">
-                    <h3 class="titulo tarjeta">DEPORTES</h3>
-                    <p class="tarjeta descricion"> me gustan mucho los deporte </p>
-                </div>
+            <div class="tarjeta">
+                <img class="img-fluid" src="assets/img/portfolio/Musica.png" alt="Musica" />
+            </div>
 
-                <div class="tarjeta">
-                    <img class="tarjetaimagen" src="../pagina/assets/portafolio/Videotape-bro.png">
-                    <h3 class="titulo tarjeta">PELICULAS</h3>
-                    <p class="tarjeta descricion">mis películas favoritas son la noche de las narices frias, x men y algunas de marvel</p>
-                </div>
-        </section>
+            <div class="tarjeta">
+                <img class="img-fluid" src="assets/img/portfolio/Peliculas.png" alt="Peliculas" />  
+            </div>
+        </div>
 
-         <section class="sobre-mi" id="sobreMi">
+    </section>
+
+    <section class="sobre-mi" id="sobreMi">
         <h1 class="titulo">Sobre mi</h1>
 
         <div class="divider-custom divider-light">
@@ -109,8 +101,8 @@
         </div>
 
         <div class="dos-columnas">
-            <p class="columna">soy alguien que no se conforma con lo superficial y que disfruta desglosando cómo funciona el mundo, ya sea desde una célula o desde una estructura social. </p>
-            <p class="columna">en la actualidad me voy a graduar de quinto bachillerato  </p>
+            <p class="columna">Durante los 16 curse bachillerato, ingresando a la universidad con 18 años. Actualmente he aprobado 15 cursos, entre estos Fundamentos de Construcción de Software, Matemáticas, Lógica de la Programación, Introducción a UML, Bases de Datos, Inglés, Programación Orientada a Objetos, Análisis de Requisitos del Sistema y Programación Avanzada.</p>
+            <p class="columna">Estoy por culminar este técnico y pienso continuar mis estudios en un área distinta, debido a que mis metas ahora son diferentes, de igual forma considero que lo aprendido durante estos 2 años me serán de gran ayuda en todo lo que decida realizar. </p>
         </div>
 
     </section>
@@ -126,7 +118,7 @@
 
         <div class="contenedor-formulario">
 
-              <form id="formulario" action="/enviar-datos" method="post">
+            <form id="formulario" action="/enviar-datos" method="post">
 
                 <label class="etiqueta" for="nombre">Nombre</label>
                 <input type="text" id="nombre" name="nombre" required>
@@ -150,21 +142,13 @@
     </section>
 
     <footer class="contenedor-footer">
-
-
-        
-    </footer>
-    </main>
-
-
-    <footer class="contenedor-footer">
         <div class="tres-columnas">
             <div class="columna-ubicacion">
                 <h1>Ubicación</h4>
                 <p>Sacatepéquez, Guatemala</p>
                 <div class="mapa">
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.919254054297!2d-90.74494972615938!3d14.546609978398758!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85890e1735097955%3A0x95d3d150cd23eeb8!2sCentro%20Educativo%20El%20Valle!5e0!3m2!1ses-419!2sgt!4v1779372577346!5m2!1ses-419!2sgt" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                </div>ef
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.9193446253375!2d-90.74237480000004!3d14.546604799999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85890e1735097955%3A0x95d3d150cd23eeb8!2sCentro%20Educativo%20El%20Valle!5e0!3m2!1ses!2sgt!4v1779045412795!5m2!1ses!2sgt" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
             </div>
 
             <div class="columna-otros">
@@ -187,8 +171,9 @@
             </div>
         </div>
     </footer>
-    
-        <div id="modoTarjeta" class="modo">
+
+
+    <div id="modoTarjeta" class="modo">
         <div class="contenido-tarjeta">
             <button class="cerrar-modo" id="cerrarModo">&times;</button>
             <img id="modoImg" src="" alt="Pasatiempo">
@@ -201,6 +186,7 @@
             <p id="modoDescripcion"></p>
         </div>
     </div>
+    
 
     <script src="js/scripts.js"></script>
 
