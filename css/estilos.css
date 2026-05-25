@@ -1,10 +1,10 @@
 :root{
-    --bs-body-color: #212529;
-    --bs-green: #1abc9c;;
-    --bs-teal: #bce5ab;
+    --bs-body-color: #000000;
+    --bs-green: #f77c08;;
+    --bs-teal: #ffffff;
     --bs-purple: #6f42c1;
-    --bs-blue: #2c3e50;
-    --bs-gray: #6c757d8d;
+    --bs-blue: #7911b6;
+    --bs-gray: #8a1fc98d;
 }
 
 body{
@@ -72,6 +72,7 @@ nav {
 }
 
 .logo{
+    width: 10%;
     color: white;
     font-weight: bold;
     font-size: 1.5rem;
@@ -123,9 +124,10 @@ nav {
 }
 
 .info{
+    color: #000000;
     font-size: 2rem;
-    background-image: url(../assets/img/fondo.jpg);
-    /* background-size: cover; // La imagen cubre la totalidad del espacio*/
+    background-image: url(../assets/fondo.jfif);
+    background-size: cover; // La imagen cubre la totalidad del espacio*/
 }
 
 .info h1{
@@ -180,8 +182,9 @@ nav {
 
 
 .sobre-mi{
-    background-image: url(../assets/img/fondo.jpg);
-    /* background-size: cover; // La imagen cubre la totalidad del espacio*/
+    color: #000000;
+    background-image: url(../assets/fondo.jfif);
+    background-size: cover; // La imagen cubre la totalidad del espacio*/
 }
 
 .dos-columnas {

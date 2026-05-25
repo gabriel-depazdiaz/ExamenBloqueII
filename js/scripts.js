@@ -52,29 +52,29 @@ const cerrarModo = document.getElementById("cerrarModo");
 
 //Información para las tarjetas
 const infoHobbies = {
-    "atletismo": {
-        titulo: "Atletismo",
-        descripcion: "Me apasiona el entrenamiento constante y la disciplina que el atletismo aporta a mi rutina. Correr me ayuda a mantener la mente enfocada y superar mis propios límites físicas."
+    "cebolla": {
+        titulo: "cebolla",
+        descripcion: "este producto se encuentra en oferta durante este tiempo."
     },
-    "comic": {
-        titulo: "Cómics",
-        descripcion: "Disfruto enormemente de las novelas gráficas y las historietas. Es una excelente combinación de arte visual, diseño de personajes y narrativas creativas."
+    "crema": {
+        titulo: "crema",
+        descripcion: "disfruta de una deliciosa crema para tus alimentos "
     },
-    "libros": {
-        titulo: "Libros",
-        descripcion: "En la lectura he econtrado un mundo lleno de posivilidades \nMis favoritos: \nDemian - Hermann Hesse \nHarry Potter - JK Rowling \nMitos Griegos - Mary Pope Osborne \nEl jardin de las mariposas - Dot Hutchison"
+    "limon": {
+        titulo: "limon",
+        descripcion: "este producto se encuentra en oferta durante este tiempo"
     },
-    "luna": {
-        titulo: "Astronomía",
-        descripcion: "Observar el cielo nocturno y seguir las fases de la luna es uno de mis pasatiempos favoritos. Me fascina la inmensidad del espacio y la naturaleza."
+    "papel mayordomo": {
+        titulo: "papel",
+        descripcion: "este producto se encuentra en oferta durante este tiempo."
     },
-    "musica": {
-        titulo: "Música",
-        descripcion: "La música es mi compañera indispensable mientras programo y diseño algo divertido. Disfruto descubrir nuevos géneros y ritmos de diferentes partes del mundo."
+    "papas": {
+        titulo: "papas",
+        descripcion: "deliciosas papas para tus comidad"
     },
-    "peliculas": {
-        titulo: "Cine y Películas",
-        descripcion: "Me encanta elos guiones de ciencia ficción y los thrillers psicológicos que desafían al espectador con giros inesperados."
+    "queso": {
+        titulo: "queso",
+        descripcion: "este producto se encuentra en oferta durante este tiempo"
     }
 };
 
